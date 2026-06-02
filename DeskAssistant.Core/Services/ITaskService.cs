@@ -6,15 +6,15 @@ namespace DeskAssistant.Core.Services
     {
         Task<CalendarTaskEntity> AddTaskAsync(CalendarTaskEntity taskEntity);
         Task<List<CalendarTaskEntity>> GetTasksForDateAsync(DateTime date);
-        Task<CalendarTaskEntity> GetTaskByIdAsync(int id);
-        Task<bool> DeleteTaskAsync(int id);
+        Task<CalendarTaskEntity> GetTaskByIdAsync(string id);
+        Task<bool> DeleteTaskAsync(string id);
 
         Task<List<CalendarTaskEntity>> GetAllTasksAsync();
         Task AddTaskForSelectedDate(CalendarTaskEntity taskEntity);
         Task UpdateTaskAsync(CalendarTaskModel taskEntity, TaskStatusEnum status);
         Task DataBaseEchoAsync();
 
-        Task<bool> DeleteTaskByIdAsync(int id);
+        Task<bool> DeleteTaskByIdAsync(string id);
         Task<bool> DeleteExpiredTasksAsync(int daysToKeep);
         Task<bool> DeleteCompletedTasksAsync();
     }

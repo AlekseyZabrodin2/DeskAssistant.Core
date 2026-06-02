@@ -9,6 +9,9 @@ namespace DeskAssistant.Core.Models
 
         [ObservableProperty]
         public partial string ClientId { get; set; }
+
+        [ObservableProperty]
+        public partial string NotificationTaskId {  get; set; }
         [ObservableProperty]
         public partial bool IsEnabled { get; set; }
         [ObservableProperty]
