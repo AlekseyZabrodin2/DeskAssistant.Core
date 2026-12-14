@@ -5,7 +5,7 @@ namespace DeskAssistant.Core.Models
     public partial class CalendarTaskModel : ObservableObject
     {
         [ObservableProperty]
-        public partial int Id { get; set; }
+        public partial string Id { get; set; }
 
         [ObservableProperty]
         public partial string Name { get; set; } = string.Empty;
@@ -23,7 +23,9 @@ namespace DeskAssistant.Core.Models
         [ObservableProperty]
         public partial TimeSpan? DueTime { get; set; }
         [ObservableProperty]
-        public partial DateTime? ReminderTime { get; set; }
+        public partial TimeSpan ReminderTime { get; set; }
+        [ObservableProperty]
+        public partial bool NotificationIsOn { get; set; }
         [ObservableProperty]
         public partial DateTime? CompletedDate { get; set; }
         public DateTime? LocalCompletedDate => CompletedDate?.ToLocalTime();
